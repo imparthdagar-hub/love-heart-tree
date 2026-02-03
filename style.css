@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  background: #ffe6eb;
+  overflow: hidden;
+  font-family: monospace;
+}
+
+#start {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#heart {
+  font-size: 64px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+#container {
+  display: none;
+  position: fixed;
+  inset: 0;
+}
+
+#text {
+  position: absolute;
+  left: 30px;
+  top: 30px;
+  width: 40%;
+  color: #ff4d88;
+  font-size: 16px;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+canvas {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
